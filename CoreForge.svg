@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+  <g transform="translate(8,8)" stroke="#b5d334" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M12 0v8M28 0v8M44 0v8M12 56v8M28 56v8M44 56v8M0 12h8M0 28h8M0 44h8M56 12h8M56 28h8M56 44h8"/>
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="#0b0d0c"/>
+    <path d="M32 18l12 7v14l-12 7-12-7V25z" fill="#b5d334" stroke="none"/>
+  </g>
+  <text x="84" y="48" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="32" font-weight="800" fill="#e6eae8">Core<tspan fill="#b5d334">Forge</tspan></text>
+  <text x="86" y="66" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#9aa5a0" letter-spacing="3">PC COMPONENTS</text>
+</svg>

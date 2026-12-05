@@ -1,0 +1,7 @@
+# CoreForge
+
+A six-page demonstration online store for PC parts, built with HTML and CSS only (no scripts).
+
+Unit QU034690 Website Design and Development, Access to HE Diploma Computing.
+
+Pages: Home, Products, About, Services, Contact and the message page.

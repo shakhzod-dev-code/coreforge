@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact CoreForge by email, phone or the message form.">
+    <title>Contact | CoreForge</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main">
+        <a class="brand" href="index.html" aria-label="CoreForge home">
+          <img src="CoreForge.svg" alt="CoreForge" width="150" height="40">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-sub">
+            <a href="products.html">Products</a>
+            <ul class="submenu">
+              <li><a href="products.html#processors">Processors</a></li>
+              <li><a href="products.html#graphics-cards">Graphics cards</a></li>
+              <li><a href="products.html#memory">Memory</a></li>
+              <li><a href="products.html#storage">Storage</a></li>
+              <li><a href="products.html#motherboards">Motherboards</a></li>
+              <li><a href="products.html#cooling">Cooling</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <a href="about.html">About</a>
+            <ul class="submenu">
+              <li><a href="about.html#questions">Questions and answers</a></li>
+              <li><a href="about.html#find-us">Find us</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <a href="services.html">Services</a>
+            <ul class="submenu">
+              <li><a href="services.html#how-to-order">How to order</a></li>
+              <li><a href="services.html#budget-guide">Budget guide</a></li>
+              <li><a href="services.html#brands">Brands we stock</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="section container">
+        <h1>Contact Us</h1>
+
+        <div class="contact-layout">
+          <div class="info-card">
+            <h2>Get in touch</h2>
+            <ul class="plain-list">
+              <li>Email: <a href="mailto:hello@coreforge.com">hello@coreforge.com</a></li>
+              <li>Phone: 020 7946 0123</li>
+              <li>Location: Bow&nbsp;Road, London, UK</li>
+            </ul>
+          </div>
+
+          <div class="form-card">
+            <h2>Send us a message</h2>
+            <p>All fields are required. This is a demonstration form: your browser checks it, but nothing is sent anywhere.</p>
+
+            <form action="thanks.html">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" type="text" minlength="2" maxlength="60" autocomplete="name" aria-describedby="name-hint" required>
+                <span class="hint" id="name-hint">Enter at least 2 characters.</span>
+              </div>
+
+              <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" type="email" maxlength="100" autocomplete="email" aria-describedby="email-hint" required>
+                <span class="hint" id="email-hint">Enter an email address like name@example.com.</span>
+              </div>
+
+              <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic" aria-describedby="topic-hint" required>
+                  <option value="">Choose a topic</option>
+                  <option>An order</option>
+                  <option>Build advice</option>
+                  <option>Warranty and returns</option>
+                  <option>Something else</option>
+                </select>
+                <span class="hint" id="topic-hint">Choose a topic from the list.</span>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" minlength="10" maxlength="1000" aria-describedby="message-hint" required></textarea>
+                <span class="hint" id="message-hint">Write at least 10 characters.</span>
+              </div>
+
+              <div class="field checkbox-field">
+                <input id="consent" type="checkbox" aria-describedby="consent-hint" required>
+                <label for="consent">I agree that CoreForge may use these details only to reply to my message.</label>
+                <span class="hint" id="consent-hint">Tick the box to agree before sending.</span>
+              </div>
+
+              <button type="submit" class="button-solid">Send message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <img src="CoreForge.svg" alt="CoreForge" width="150" height="40">
+          <span>PC components for gamers, creators and builders.</span>
+        </div>
+        <nav aria-label="Footer">
+          <span class="footer-title">Explore</span>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <span class="footer-title">Get in touch</span>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@coreforge.com">hello@coreforge.com</a></li>
+            <li>Bow&nbsp;Road, London, UK</li>
+          </ul>
+        </div>
+        <p>&copy; 2026 CoreForge. All prices include VAT.</p>
+      </div>
+    </footer>
+  </body>
+</html>

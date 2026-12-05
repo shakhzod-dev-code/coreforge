@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse CoreForge PC components by category and ask about the parts you want.">
+    <title>Products | CoreForge</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main">
+        <a class="brand" href="index.html" aria-label="CoreForge home">
+          <img src="CoreForge.svg" alt="CoreForge" width="150" height="40">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-sub">
+            <a href="products.html" aria-current="page">Products</a>
+            <ul class="submenu">
+              <li><a href="products.html#processors">Processors</a></li>
+              <li><a href="products.html#graphics-cards">Graphics cards</a></li>
+              <li><a href="products.html#memory">Memory</a></li>
+              <li><a href="products.html#storage">Storage</a></li>
+              <li><a href="products.html#motherboards">Motherboards</a></li>
+              <li><a href="products.html#cooling">Cooling</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <a href="about.html">About</a>
+            <ul class="submenu">
+              <li><a href="about.html#questions">Questions and answers</a></li>
+              <li><a href="about.html#find-us">Find us</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <a href="services.html">Services</a>
+            <ul class="submenu">
+              <li><a href="services.html#how-to-order">How to order</a></li>
+              <li><a href="services.html#budget-guide">Budget guide</a></li>
+              <li><a href="services.html#brands">Brands we stock</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="section container">
+        <h1>Products</h1>
+        <p>Browse the range by category, or use the buttons to show one category at a time. Tick "Add to basket" to keep a running total, then press "Ask about it" or "Send us my list" to send us a message.</p>
+
+        <div class="catalogue">
+          <nav aria-label="Product categories">
+            <ul class="category-links">
+              <li><a href="#processors">Processors</a></li>
+              <li><a href="#graphics-cards">Graphics cards</a></li>
+              <li><a href="#memory">Memory</a></li>
+              <li><a href="#storage">Storage</a></li>
+              <li><a href="#motherboards">Motherboards</a></li>
+              <li><a href="#cooling">Cooling</a></li>
+            </ul>
+          </nav>
+          <div class="catalogue-main">
+            <fieldset class="filter-bar">
+              <legend>Show products</legend>
+              <input class="visually-hidden chip-input" type="radio" name="category" id="cat-all" checked>
+              <label for="cat-all">All</label>
+              <input class="visually-hidden chip-input" type="radio" name="category" id="cat-processors">
+              <label for="cat-processors">Processors</label>
+              <input class="visually-hidden chip-input" type="radio" name="category" id="cat-graphics-cards">
+              <label for="cat-graphics-cards">Graphics cards</label>
+              <input class="visually-hidden chip-input" type="radio" name="category" id="cat-memory">
+              <label for="cat-memory">Memory</label>
+              <input class="visually-hidden chip-input" type="radio" name="category" id="cat-storage">
+              <label for="cat-storage">Storage</label>
+              <input class="visually-hidden chip-input" type="radio" name="category" id="cat-motherboards">
+              <label for="cat-motherboards">Motherboards</label>
+              <input class="visually-hidden chip-input" type="radio" name="category" id="cat-cooling">
+              <label for="cat-cooling">Cooling</label>
+            </fieldset>
+
+            <section class="category-block" id="block-processors" aria-labelledby="processors">
+              <h2 id="processors">Processors</h2>
+              <div class="products-grid">
+                <article class="product-card price-399" id="ryzen7">
+                  <img class="product-image" src="images/cpu.svg" alt="Ryzen 7 Processor" loading="lazy">
+                  <h3>Ryzen 7 Processor</h3>
+                  <p>8 cores of fast gaming performance.</p>
+                  <div class="product-meta">
+                    <span>&pound;399</span>
+                    <a href="contact.html" aria-label="Ask about it: Ryzen 7 Processor">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ryzen7">
+                    <label for="add-ryzen7">Add to basket<span class="visually-hidden">: Ryzen 7 Processor</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-229" id="corei5">
+                  <img class="product-image" src="images/cpu.svg" alt="Core i5 Processor" loading="lazy">
+                  <h3>Core i5 Processor</h3>
+                  <span class="badge badge-new">New</span>
+                  <p>Six cores for everyday and office builds.</p>
+                  <div class="product-meta">
+                    <span>&pound;229</span>
+                    <a href="contact.html" aria-label="Ask about it: Core i5 Processor">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-corei5">
+                    <label for="add-corei5">Add to basket<span class="visually-hidden">: Core i5 Processor</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-189" id="ryzen5">
+                  <img class="product-image" src="images/cpu.svg" alt="Ryzen 5 Processor" loading="lazy">
+                  <h3>Ryzen 5 Processor</h3>
+                  <p>Six fast cores for smooth 1080p gaming.</p>
+                  <div class="product-meta">
+                    <span>&pound;189</span>
+                    <a href="contact.html" aria-label="Ask about it: Ryzen 5 Processor">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ryzen5">
+                    <label for="add-ryzen5">Add to basket<span class="visually-hidden">: Ryzen 5 Processor</span></label>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="category-block" id="block-graphics-cards" aria-labelledby="graphics-cards">
+              <h2 id="graphics-cards">Graphics cards</h2>
+              <div class="products-grid">
+                <article class="product-card price-599" id="rtx4070">
+                  <img class="product-image" src="images/gpu.svg" alt="RTX 4070 Graphics Card" loading="lazy">
+                  <h3>RTX 4070 Graphics Card</h3>
+                  <p>Smooth 1440p gaming and rendering.</p>
+                  <div class="product-meta">
+                    <span>&pound;599</span>
+                    <a href="contact.html" aria-label="Ask about it: RTX 4070 Graphics Card">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-rtx4070">
+                    <label for="add-rtx4070">Add to basket<span class="visually-hidden">: RTX 4070 Graphics Card</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-249" id="rx7600">
+                  <img class="product-image" src="images/gpu.svg" alt="RX 7600 Graphics Card" loading="lazy">
+                  <h3>RX 7600 Graphics Card</h3>
+                  <p>Great 1080p gaming on a budget.</p>
+                  <div class="product-meta">
+                    <span>&pound;249</span>
+                    <a href="contact.html" aria-label="Ask about it: RX 7600 Graphics Card">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-rx7600">
+                    <label for="add-rx7600">Add to basket<span class="visually-hidden">: RX 7600 Graphics Card</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-299" id="rtx4060">
+                  <img class="product-image" src="images/gpu.svg" alt="RTX 4060 Graphics Card" loading="lazy">
+                  <h3>RTX 4060 Graphics Card</h3>
+                  <p>Solid 1080p gaming with ray tracing.</p>
+                  <div class="product-meta">
+                    <span>&pound;299</span>
+                    <a href="contact.html" aria-label="Ask about it: RTX 4060 Graphics Card">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-rtx4060">
+                    <label for="add-rtx4060">Add to basket<span class="visually-hidden">: RTX 4060 Graphics Card</span></label>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="category-block" id="block-memory" aria-labelledby="memory">
+              <h2 id="memory">Memory</h2>
+              <div class="products-grid">
+                <article class="product-card price-124" id="ddr5-32">
+                  <img class="product-image" src="images/ram.svg" alt="DDR5 32GB RAM" loading="lazy">
+                  <h3>DDR5 32GB RAM</h3>
+                  <p>Fast memory for multitasking.</p>
+                  <div class="product-meta">
+                    <span>&pound;124</span>
+                    <a href="contact.html" aria-label="Ask about it: DDR5 32GB RAM">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ddr5-32">
+                    <label for="add-ddr5-32">Add to basket<span class="visually-hidden">: DDR5 32GB RAM</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-69" id="ddr5-16">
+                  <img class="product-image" src="images/ram.svg" alt="DDR5 16GB RAM" loading="lazy">
+                  <h3>DDR5 16GB RAM</h3>
+                  <p>A solid start for a new build.</p>
+                  <div class="product-meta">
+                    <span>&pound;69</span>
+                    <a href="contact.html" aria-label="Ask about it: DDR5 16GB RAM">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ddr5-16">
+                    <label for="add-ddr5-16">Add to basket<span class="visually-hidden">: DDR5 16GB RAM</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-229" id="ddr5-64">
+                  <img class="product-image" src="images/ram.svg" alt="DDR5 64GB RAM" loading="lazy">
+                  <h3>DDR5 64GB RAM</h3>
+                  <p>Room for heavy video editing and large projects.</p>
+                  <div class="product-meta">
+                    <span>&pound;229</span>
+                    <a href="contact.html" aria-label="Ask about it: DDR5 64GB RAM">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ddr5-64">
+                    <label for="add-ddr5-64">Add to basket<span class="visually-hidden">: DDR5 64GB RAM</span></label>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="category-block" id="block-storage" aria-labelledby="storage">
+              <h2 id="storage">Storage</h2>
+              <div class="products-grid">
+                <article class="product-card price-79" id="ssd-1tb">
+                  <img class="product-image" src="images/ssd.svg" alt="1TB NVMe SSD" loading="lazy">
+                  <h3>1TB NVMe SSD</h3>
+                  <span class="badge badge-new">New</span>
+                  <p>Quick start-up and fast game loading.</p>
+                  <div class="product-meta">
+                    <span>&pound;79</span>
+                    <a href="contact.html" aria-label="Ask about it: 1TB NVMe SSD">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ssd-1tb">
+                    <label for="add-ssd-1tb">Add to basket<span class="visually-hidden">: 1TB NVMe SSD</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-139" id="ssd-2tb">
+                  <img class="product-image" src="images/ssd.svg" alt="2TB NVMe SSD" loading="lazy">
+                  <h3>2TB NVMe SSD</h3>
+                  <p>Plenty of room for a big game library.</p>
+                  <div class="product-meta">
+                    <span>&pound;139</span>
+                    <a href="contact.html" aria-label="Ask about it: 2TB NVMe SSD">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ssd-2tb">
+                    <label for="add-ssd-2tb">Add to basket<span class="visually-hidden">: 2TB NVMe SSD</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-299" id="ssd-4tb">
+                  <img class="product-image" src="images/ssd.svg" alt="4TB NVMe SSD" loading="lazy">
+                  <h3>4TB NVMe SSD</h3>
+                  <p>Very large capacity for games and media.</p>
+                  <div class="product-meta">
+                    <span>&pound;299</span>
+                    <a href="contact.html" aria-label="Ask about it: 4TB NVMe SSD">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-ssd-4tb">
+                    <label for="add-ssd-4tb">Add to basket<span class="visually-hidden">: 4TB NVMe SSD</span></label>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="category-block" id="block-motherboards" aria-labelledby="motherboards">
+              <h2 id="motherboards">Motherboards</h2>
+              <div class="products-grid">
+                <article class="product-card price-189" id="b650">
+                  <img class="product-image" src="images/motherboard.svg" alt="B650 Motherboard" loading="lazy">
+                  <h3>B650 Motherboard</h3>
+                  <p>Supports DDR5 memory and fast SSDs.</p>
+                  <div class="product-meta">
+                    <span>&pound;189</span>
+                    <a href="contact.html" aria-label="Ask about it: B650 Motherboard">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-b650">
+                    <label for="add-b650">Add to basket<span class="visually-hidden">: B650 Motherboard</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-249" id="x670">
+                  <img class="product-image" src="images/motherboard.svg" alt="X670 Motherboard" loading="lazy">
+                  <h3>X670 Motherboard</h3>
+                  <p>Extra expansion slots and room for future upgrades.</p>
+                  <div class="product-meta">
+                    <span>&pound;249</span>
+                    <a href="contact.html" aria-label="Ask about it: X670 Motherboard">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-x670">
+                    <label for="add-x670">Add to basket<span class="visually-hidden">: X670 Motherboard</span></label>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="category-block" id="block-cooling" aria-labelledby="cooling">
+              <h2 id="cooling">Cooling</h2>
+              <div class="products-grid">
+                <article class="product-card price-39" id="cooler">
+                  <img class="product-image" src="images/cooler.svg" alt="Tower Air Cooler" loading="lazy">
+                  <h3>Tower Air Cooler</h3>
+                  <p>Quiet cooling for most processors.</p>
+                  <div class="product-meta">
+                    <span>&pound;39</span>
+                    <a href="contact.html" aria-label="Ask about it: Tower Air Cooler">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-cooler">
+                    <label for="add-cooler">Add to basket<span class="visually-hidden">: Tower Air Cooler</span></label>
+                  </div>
+                </article>
+
+                <article class="product-card price-89" id="liquid-240">
+                  <img class="product-image" src="images/liquid-cooler.svg" alt="240mm Liquid Cooler" loading="lazy">
+                  <h3>240mm Liquid Cooler</h3>
+                  <p>Keeps high-end processors cool under heavy load.</p>
+                  <div class="product-meta">
+                    <span>&pound;89</span>
+                    <a href="contact.html" aria-label="Ask about it: 240mm Liquid Cooler">Ask about it</a>
+                  </div>
+                  <div class="basket-row">
+                    <input class="visually-hidden basket-toggle" type="checkbox" id="add-liquid-240">
+                    <label for="add-liquid-240">Add to basket<span class="visually-hidden">: 240mm Liquid Cooler</span></label>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <div class="basket-bar">
+              <span class="basket-title">Your basket</span>
+              <span class="basket-items"></span>
+              <span class="basket-total"></span>
+              <a class="button" href="contact.html">Send us my list</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <img src="CoreForge.svg" alt="CoreForge" width="150" height="40">
+          <span>PC components for gamers, creators and builders.</span>
+        </div>
+        <nav aria-label="Footer">
+          <span class="footer-title">Explore</span>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <span class="footer-title">Get in touch</span>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@coreforge.com">hello@coreforge.com</a></li>
+            <li>Bow&nbsp;Road, London, UK</li>
+          </ul>
+        </div>
+        <p>&copy; 2026 CoreForge. All prices include VAT.</p>
+      </div>
+    </footer>
+  </body>
+</html>
