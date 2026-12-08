@@ -84,6 +84,12 @@
               <input class="visually-hidden chip-input" type="radio" name="category" id="cat-cooling">
               <label for="cat-cooling">Cooling</label>
             </fieldset>
+            <div class="sort-bar">
+              <button type="button" class="button button-ghost sort-button" id="sort-button" hidden>
+                Sort by price: low to high
+              </button>
+              <p class="sort-message" id="sort-message" role="status"></p>
+            </div>
 
             <section class="category-block" id="block-processors" aria-labelledby="processors">
               <h2 id="processors">Processors</h2>
@@ -324,5 +330,6 @@
         <p>&copy; 2026 CoreForge. All prices include VAT.</p>
       </div>
     </footer>
+    <script src="sort.js"></script>
   </body>
 </html>
