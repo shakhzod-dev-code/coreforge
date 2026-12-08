@@ -679,21 +679,8 @@ h2[id] {
   background: var(--border);
 }
 
-.price-39 { --price: 39; }
-.price-69 { --price: 69; }
-.price-79 { --price: 79; }
-.price-89 { --price: 89; }
-.price-124 { --price: 124; }
-.price-139 { --price: 139; }
-.price-189 { --price: 189; }
-.price-229 { --price: 229; }
-.price-249 { --price: 249; }
-.price-299 { --price: 299; }
-.price-399 { --price: 399; }
-.price-599 { --price: 599; }
-
 .catalogue-main {
-  counter-reset: items 0 total 0;
+  counter-reset: items 0;
 }
 
 .filter-bar,
@@ -809,7 +796,7 @@ h2[id] {
   }
 
   .product-card:has(.basket-toggle:checked) {
-    counter-increment: items 1 total var(--price);
+    counter-increment: items 1;
   }
 
   .basket-bar {
@@ -834,12 +821,6 @@ h2[id] {
 
   .basket-items::before {
     content: "Items: " counter(items);
-  }
-
-  .basket-total::before {
-    content: "Total: \00a3" counter(total);
-    color: var(--accent);
-    font-weight: 700;
   }
 
   .basket-bar .button {
