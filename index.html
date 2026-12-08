@@ -51,6 +51,10 @@
 
     <main id="main">
       <section class="hero">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/photos/hero-small.jpg">
+          <img class="hero-photo" src="images/photos/hero.jpg" alt="" width="1280" height="720" fetchpriority="high">
+        </picture>
         <div class="container hero-content">
           <p class="eyebrow">New arrivals</p>
           <h1>Build your <span class="accent">dream PC</span></h1>
@@ -61,7 +65,7 @@
             <a class="button" href="products.html">Shop now</a>
             <a class="button button-ghost" href="contact.html">Get build advice</a>
           </div>
-          <ul class="trust-bar" aria-label="Why shop with CoreForge">
+          <ul class="trust-bar">
             <li>Genuine, tested parts</li>
             <li>2&nbsp;year warranty</li>
             <li>Prices include VAT</li>
@@ -74,9 +78,10 @@
         <h2>Featured products</h2>
         <div class="card-grid">
           <article class="product-card" id="ryzen7">
-            <img class="product-image" src="images/cpu.svg" alt="Ryzen 7 Processor">
+            <div class="product-photo"><img class="product-image" src="images/photos/ryzen7.jpg" alt="AMD Ryzen processor fitted in a motherboard socket" width="640" height="480" loading="lazy"></div>
             <h3>Ryzen 7 Processor</h3>
             <p>8 cores of fast gaming performance.</p>
+            <ul class="specs"><li>8 cores</li><li>AMD</li><li>Gaming</li></ul>
             <div class="product-meta">
               <span>&pound;399</span>
               <a href="products.html#ryzen7" aria-label="View: Ryzen 7 Processor">View</a>
@@ -84,9 +89,10 @@
           </article>
 
           <article class="product-card" id="rtx4070">
-            <img class="product-image" src="images/gpu.svg" alt="RTX 4070 Graphics Card">
+            <div class="product-photo"><img class="product-image" src="images/photos/rtx4070.jpg" alt="Graphics card with three black fans" width="640" height="480" loading="lazy"></div>
             <h3>RTX 4070 Graphics Card</h3>
             <p>Smooth 1440p gaming and rendering.</p>
+            <ul class="specs"><li>NVIDIA</li><li>Ray tracing</li><li>1440p</li></ul>
             <div class="product-meta">
               <span>&pound;599</span>
               <a href="products.html#rtx4070" aria-label="View: RTX 4070 Graphics Card">View</a>
@@ -94,9 +100,10 @@
           </article>
 
           <article class="product-card" id="ddr5-32">
-            <img class="product-image" src="images/ram.svg" alt="DDR5 32GB RAM">
+            <div class="product-photo"><img class="product-image" src="images/photos/ddr5-32.jpg" alt="Two white DDR5 memory modules" width="640" height="480" loading="lazy"></div>
             <h3>DDR5 32GB RAM</h3>
             <p>Fast memory for multitasking.</p>
+            <ul class="specs"><li>32GB</li><li>DDR5</li></ul>
             <div class="product-meta">
               <span>&pound;124</span>
               <a href="products.html#ddr5-32" aria-label="View: DDR5 32GB RAM">View</a>
@@ -109,12 +116,12 @@
       <section class="section container">
         <h2>Shop by category</h2>
         <ul class="category-tiles">
-          <li><a href="products.html#processors"><span class="tile-text"><span class="tile-name">Processors</span><span class="tile-count">3 products</span></span></a></li>
-          <li><a href="products.html#graphics-cards"><span class="tile-text"><span class="tile-name">Graphics cards</span><span class="tile-count">3 products</span></span></a></li>
-          <li><a href="products.html#memory"><span class="tile-text"><span class="tile-name">Memory</span><span class="tile-count">3 products</span></span></a></li>
-          <li><a href="products.html#storage"><span class="tile-text"><span class="tile-name">Storage</span><span class="tile-count">3 products</span></span></a></li>
-          <li><a href="products.html#motherboards"><span class="tile-text"><span class="tile-name">Motherboards</span><span class="tile-count">2 products</span></span></a></li>
-          <li><a href="products.html#cooling"><span class="tile-text"><span class="tile-name">Cooling</span><span class="tile-count">2 products</span></span></a></li>
+          <li><a href="products.html#processors"><img src="images/photos/cat-processors.jpg" alt="" width="520" height="340" loading="lazy"><span class="tile-text"><span class="tile-name">Processors</span><span class="tile-count">3 products</span></span></a></li>
+          <li><a href="products.html#graphics-cards"><img src="images/photos/cat-graphics.jpg" alt="" width="520" height="340" loading="lazy"><span class="tile-text"><span class="tile-name">Graphics cards</span><span class="tile-count">3 products</span></span></a></li>
+          <li><a href="products.html#memory"><img src="images/photos/cat-memory.jpg" alt="" width="520" height="340" loading="lazy"><span class="tile-text"><span class="tile-name">Memory</span><span class="tile-count">3 products</span></span></a></li>
+          <li><a href="products.html#storage"><img src="images/photos/cat-storage.jpg" alt="" width="520" height="340" loading="lazy"><span class="tile-text"><span class="tile-name">Storage</span><span class="tile-count">3 products</span></span></a></li>
+          <li><a href="products.html#motherboards"><img src="images/photos/cat-motherboards.jpg" alt="" width="520" height="340" loading="lazy"><span class="tile-text"><span class="tile-name">Motherboards</span><span class="tile-count">2 products</span></span></a></li>
+          <li><a href="products.html#cooling"><img src="images/photos/cat-cooling.jpg" alt="" width="520" height="340" loading="lazy"><span class="tile-text"><span class="tile-name">Cooling</span><span class="tile-count">2 products</span></span></a></li>
         </ul>
       </section>
 
@@ -161,6 +168,7 @@
             <li><a href="about.html">About</a></li>
             <li><a href="services.html">Services</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html#photo-credits">Photo credits</a></li>
           </ul>
         </nav>
         <div>
