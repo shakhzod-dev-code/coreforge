@@ -1,6 +1,6 @@
 # CoreForge
 
-A six-page demonstration online store for PC parts, built with HTML and CSS, plus one small script (sort.js) that sorts the products by price.
+A six-page demonstration online store for PC parts, built with HTML and CSS only (no JavaScript).
 
 Unit QU034690 Website Design and Development, Access to HE Diploma Computing.
 

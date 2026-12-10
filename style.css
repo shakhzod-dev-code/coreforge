@@ -660,7 +660,7 @@ h2[id] {
   margin-top: 2.5rem;
 }
 
-.sort-bar + .category-block {
+.filter-bar + .category-block {
   margin-top: 1.5rem;
 }
 
@@ -1542,33 +1542,6 @@ textarea {
   .hero-photo,
   .hero::after,
   .page-banner {
-    display: none;
-  }
-}
-
-.sort-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  margin-top: 0.5rem;
-}
-
-.sort-button {
-  padding: 0.4rem 1rem;
-}
-
-.sort-button[hidden] {
-  display: none;
-}
-
-.sort-message {
-  margin: 0;
-  color: var(--muted);
-}
-
-@media print {
-  .sort-bar {
     display: none;
   }
 }
